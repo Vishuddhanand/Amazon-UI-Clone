@@ -1,0 +1,1 @@
+alert("Welcome to the Amazon clone Developed by Vishuddhanand Pillewan") 
